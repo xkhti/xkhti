@@ -1,6 +1,6 @@
 <div align="center">
   
-  # Hey, I'm Sattam 👋
+  # Hey, I'm ZEON 👋
   
   **15 y/o Discord Tool Developer**  
   Python • Java • C++ • AI Enthusiast
